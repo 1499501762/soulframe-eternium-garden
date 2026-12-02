@@ -1528,7 +1528,6 @@
         status
       ]),
       initial,
-      initial,
       empty,
       resultList,
       loadMore
