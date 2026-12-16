@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.3.1 - 2026-12-17
+
+### Changed
+
+- Refreshed the Ancestral Archive localization snapshot to 25,491 entries (2026-12-17): 276 entries added, 66 removed, 39 English strings and 75 Chinese strings updated.
+
 ## 0.3.0 - 2026-11-29
 
 ### Added

@@ -16,10 +16,10 @@ const root = path.join(__dirname, '..');
 
 test('archive ships the complete extracted localization table', () => {
   assert.equal(archive.source, 'ee-localization');
-  assert.equal(archive.updated, '2026-11-29');
-  assert.equal(archive.count, 25281);
-  assert.equal(archive.entries.length, 25281);
-  assert.equal(new Set(archive.entries.map((entry) => entry.key)).size, 25281);
+  assert.equal(archive.updated, '2026-12-17');
+  assert.equal(archive.count, 25491);
+  assert.equal(archive.entries.length, 25491);
+  assert.equal(new Set(archive.entries.map((entry) => entry.key)).size, 25491);
   for (const entry of archive.entries) {
     assert.equal(typeof entry.key, 'string');
     assert.equal(typeof entry.en, 'string');

@@ -49,7 +49,7 @@ test('index exposes the manifest, icons, and service-worker registration', () =>
 });
 
 test('service worker precaches the shell without the large archive table', () => {
-  assert.ok(sw.includes("const CACHE_VERSION = 'sf-eg-v0.3.0'"));
+  assert.ok(sw.includes("const CACHE_VERSION = 'sf-eg-v0.3.1'"));
   assert.ok(sw.includes("addEventListener('install'"));
   assert.ok(sw.includes("addEventListener('fetch'"));
   assert.ok(sw.includes("addEventListener('message'"));

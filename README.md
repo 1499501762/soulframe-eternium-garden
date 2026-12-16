@@ -4,7 +4,7 @@ English | [中文](README.zh.md)
 
 ![Soulframe Eternium Garden home page](assets/img/readme-home.png)
 
-A bilingual, offline-friendly Soulframe utility hub. Version **v0.3.0** ships the **World State** page at `#/live` (Midrath's clock, weather, Zenith's daily wares, and the Blessed Meeting), the **Temper Compendium** at `#/temper`, and the **Ancestral Archive** at `#/archive`.
+A bilingual, offline-friendly Soulframe utility hub. Version **v0.3.1** ships the **World State** page at `#/live` (Midrath's clock, weather, Zenith's daily wares, and the Blessed Meeting), the **Temper Compendium** at `#/temper`, and the **Ancestral Archive** at `#/archive`.
 
 - Live site: <https://zjm960929.github.io/soulframe-eternium-garden/>
 - Source: <https://github.com/zjm960929/soulframe-eternium-garden>
@@ -91,7 +91,7 @@ The **Temper Compendium** at `#/temper` lists all **42 current Tempers** with th
 
 ![Ancestral Archive page](assets/img/readme-archive.png)
 
-The **Ancestral Archive** at `#/archive` searches the complete Chinese/English localization table extracted with `ee-localization`: **25,281 key/English/Chinese entries**. It detects the input language automatically: Chinese input searches Chinese → English, and English input searches English → Chinese. Search is case-insensitive and supports fragments plus fuzzy subsequence matching; each result shows the matched source text, its key path, and the translation in the other language. Results are ranked by match quality and loaded 100 at a time. The archive data is loaded only when the page is first opened, so it does not delay the home page.
+The **Ancestral Archive** at `#/archive` searches the complete Chinese/English localization table extracted with `ee-localization`: **25,491 key/English/Chinese entries**. It detects the input language automatically: Chinese input searches Chinese → English, and English input searches English → Chinese. Search is case-insensitive and supports fragments plus fuzzy subsequence matching; each result shows the matched source text, its key path, and the translation in the other language. Results are ranked by match quality and loaded 100 at a time. The archive data is loaded only when the page is first opened, so it does not delay the home page.
 
 ### Installable app
 
@@ -135,7 +135,7 @@ Key implementation details:
 
 The Temper Compendium is data-driven from `assets/data/tempers.js`, with names and descriptions from the wiki and official localization. It is a static reference page.
 
-The Ancestral Archive is data-driven from `assets/data/archive.js`, regenerated with `ee-localization` on 2026-11-29. The table keeps the extracted key path, English source, and Chinese source for every entry; rows without a translation on one side show **No corresponding text** instead of inventing a translation.
+The Ancestral Archive is data-driven from `assets/data/archive.js`, regenerated with `ee-localization` on 2026-12-17. The table keeps the extracted key path, English source, and Chinese source for every entry; rows without a translation on one side show **No corresponding text** instead of inventing a translation.
 
 ### Cross-check against the live wiki
 
@@ -176,7 +176,7 @@ python scripts/build-data.py --tsv /path/to/Soulframe_zh_en.tsv
 - **Meeting rotation has no predictable data before 2026-07-23**.
 - **Two Temper descriptions lack official Chinese text**: `Bypass` and `Unnerving Blow` show the English source and a `Source text` badge; names and all other descriptions use the official localization.
 - **Temper data is a wiki/localization snapshot** (2026-11-27); a future game update may change names or descriptions before the data file is refreshed.
-- **Archive data is a localization snapshot** (2026-11-29); rows where one language is empty are still listed but show **No corresponding text**. Untranslated entries are not machine-translated.
+- **Archive data is a localization snapshot** (2026-12-17); rows where one language is empty are still listed but show **No corresponding text**. Untranslated entries are not machine-translated.
 
 ## Guide corrections
 
@@ -255,4 +255,4 @@ MIT covers the source code only. Soulframe game names, data, portraits, and othe
 
 ## Version
 
-Current version: **0.3.0**. See [CHANGELOG.md](CHANGELOG.md) for the release history.
+Current version: **0.3.1**. See [CHANGELOG.md](CHANGELOG.md) for the release history.

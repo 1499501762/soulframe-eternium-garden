@@ -4,7 +4,7 @@
  */
 'use strict';
 
-const CACHE_VERSION = 'sf-eg-v0.3.0';
+const CACHE_VERSION = 'sf-eg-v0.3.1';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 const MAX_RUNTIME_ENTRIES = 80;
